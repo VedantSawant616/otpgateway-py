@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+
+# build artifacts
+dist/
+build/
+*.egg-info/
+
+# logs
+audit.log
